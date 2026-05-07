@@ -1,0 +1,52 @@
+const books = [
+    {
+        id: 0,
+        author: "Doyle",
+        title: "Sherlock Holmes",
+        price: "Rp59.250",
+        oldPrice: "Rp75.000",
+        img: "img/study_in_scarlet.jpg",
+        promo: "-20%",
+        isbn: "9780451524935",
+        publisher: "Penguin",
+        year: "1892",
+        date: "12 Nov 1892",
+        language: "English",
+        pages: "307",
+        weight: "0.40 kg",
+        width: "13.0 cm",
+        desc: "Sherlock Holmes, detektif paling cerdas di London, menghadapi kasus pembunuhan misterius yang membawanya ke lorong-lorong gelap kota. Dengan kemampuan deduksi yang luar biasa dan bantuan sahabatnya Dr. Watson, Holmes mengungkap kejahatan yang tersembunyi di balik topeng kehormatan. Setiap petunjuk adalah teka-teki, dan setiap teka-teki membawa Holmes selangkah lebih dekat pada kebenaran yang mengejutkan."
+    },
+    {
+        id: 1,
+        author: "Dazai Osamu",
+        title: "No Longer Human",
+        price: "Rp89.000",
+        img: "img/no_longer_human.jpg",
+        isbn: "9786235966045",
+        publisher: "New Directions",
+        year: "1948",
+        date: "12 Nov 2026",
+        language: "Indonesia",
+        pages: "155",
+        weight: "0.50 kg",
+        width: "13.0 cm",
+        desc: "Yozo Oba, seorang pria yang merasa dirinya tidak mampu menjadi manusia \"seperti seharusnya.\" Sejak kecil, ia merasa terpisah dari orang lain, seolah-olah ada jarak antara dirinya dan dunia. Untuk bertahan, ia memilih bersembunyi di balik tawa dan humor. Ia menjadi badut di hadapan orang lain, menutupi kegelisahan dengan kepura-puraan. Namun, kehidupan yang dijalani dengan topeng perlahan menghancurkannya. Ia kehilangan arah, terjerat rasa bersalah, dan menjauh dari kasih sayang yang sebenarnya ia rindukan. Pada akhirnya, Yozo benar-benar meyakini bahwa dirinya \"tidak lagi manusia.\""
+    },
+    {
+        id: 2,
+        author: "Dostoevsky",
+        title: "Crime and Punishment",
+        price: "Rp88.000",
+        img: "img/crime_and_punisment.jpg",
+        isbn: "9780140449136",
+        publisher: "Penguin",
+        year: "1866",
+        date: "1 Jan 1866",
+        language: "Russian",
+        pages: "671",
+        weight: "0.80 kg",
+        width: "15.0 cm",
+        desc: "Raskolnikov, seorang mahasiswa miskin di St. Petersburg, meyakini bahwa orang-orang luar biasa berhak melanggar hukum moral demi tujuan yang lebih besar. Ia membunuh seorang rentenir tua, namun kejahatan itu tidak memberinya kebebasan — melainkan siksaan batin yang tak tertahankan. Novel psikologis Dostoevsky ini mengupas dalam tentang rasa bersalah, penebusan, dan batas antara kejeniusan dan kegilaan."
+    }
+];

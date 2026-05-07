@@ -1,0 +1,228 @@
+.contact-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 60px 100px;
+}
+
+.contact-title-page {
+    font-family: "Georgia", serif;
+    font-weight: normal;
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #721C24;
+    margin-bottom: 32px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.contact-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.contact-form-wrap {
+    flex: 1.2;
+}
+
+.contact-info-wrap {
+    flex: 0.8;
+}
+
+.contact-section-label {
+    font-family: "Georgia", serif;
+    font-weight: normal;
+    font-size: 16px;
+    color: #2b1a1a;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.input-field {
+    margin-bottom: 16px;
+}
+
+.input-field label {
+    font-size: 12px;
+    color: #721C24;
+    display: block;
+    margin-bottom: 6px;
+    font-family: "Segoe UI", sans-serif;
+    letter-spacing: 0.3px;
+}
+
+.input-field input,
+.input-field select,
+.input-field textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e0d8ce;
+    border-radius: 10px;
+    background: #faf7f2;
+    font-size: 13px;
+    font-family: "Segoe UI", sans-serif;
+    color: #2b1a1a;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-field input:focus,
+.input-field select:focus,
+.input-field textarea:focus {
+    border-color: #721C24;
+    background: white;
+}
+
+.input-field input::placeholder,
+.input-field textarea::placeholder {
+    color: #bbb;
+}
+
+.input-field select {
+    appearance: none;
+    cursor: pointer;
+    color: #2b1a1a;
+}
+
+.input-field textarea {
+    height: 140px;
+    resize: none;
+}
+
+.field-error {
+    color: #721C24;
+    font-size: 11px;
+    margin-top: 4px;
+    display: block;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.contact-submit-btn {
+    padding: 13px 40px;
+    background: #721C24;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: "Segoe UI", sans-serif;
+    margin-top: 4px;
+}
+
+.contact-submit-btn:hover {
+    background: #5c0f16;
+}
+
+.contact-success {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    padding: 14px 18px;
+    background: #D4EDDA;
+    color: #155724;
+    border-radius: 10px;
+    font-size: 13px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.contact-success i {
+    font-size: 20px;
+}
+
+.contact-info-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #ede8df;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    padding: 24px;
+}
+
+.info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 12px 0;
+}
+
+.info-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #f5f0ea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.info-icon i {
+    font-size: 18px;
+    color: #721C24;
+}
+
+.info-text label {
+    font-size: 11px;
+    color: #aaa;
+    display: block;
+    margin-bottom: 3px;
+    font-family: "Segoe UI", sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.info-text span {
+    font-size: 13px;
+    color: #2b1a1a;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.info-divider {
+    height: 1px;
+    background: #f0ebe3;
+}
+
+.contact-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 18px;
+    background: white;
+    border: 1px solid #ede8df;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #2b1a1a;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.social-btn i {
+    font-size: 20px;
+    color: #721C24;
+}
+
+.social-btn:hover {
+    border-color: #721C24;
+    background: #fff8f5;
+    color: #721C24;
+    transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+    .contact-wrapper {
+        padding: 30px 16px 80px;
+    }
+
+    .contact-layout {
+        flex-direction: column;
+    }
+}

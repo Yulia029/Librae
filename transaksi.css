@@ -1,0 +1,255 @@
+.transaksi-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 40px 100px;
+}
+
+.transaksi-title {
+    font-family: "Georgia", serif;
+    font-weight: normal;
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #721C24;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+}
+
+.filter-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 22px;
+    border-radius: 30px;
+    border: 1.5px solid #721C24;
+    background: transparent;
+    color: #721C24;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-family: "Segoe UI", sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #721C24;
+    color: white;
+}
+
+.transaksi-card {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #ede8df;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    margin-bottom: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.transaksi-card:hover {
+    box-shadow: 0 6px 24px rgba(0,0,0,0.11);
+    transform: translateY(-2px);
+}
+
+.transaksi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #f0ebe3;
+}
+
+.transaksi-header .order-num {
+    font-size: 13px;
+    font-family: "Segoe UI", sans-serif;
+    color: #2b1a1a;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.transaksi-header .order-date {
+    font-size: 11px;
+    color: #aaa;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.status-badge {
+    font-size: 11px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-family: "Segoe UI", sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.status-diproses {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.status-dikirim {
+    background: #CCE5FF;
+    color: #004085;
+}
+
+.status-selesai {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.transaksi-body {
+    padding: 16px 20px;
+}
+
+.transaksi-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 10px 0;
+    border-bottom: 1px solid #f5f0ea;
+}
+
+.transaksi-item:last-child {
+    border-bottom: none;
+}
+
+.transaksi-item-img {
+    width: 55px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.10);
+    flex-shrink: 0;
+}
+
+.transaksi-item-info h6 {
+    font-family: "Georgia", serif;
+    font-size: 14px;
+    font-weight: normal;
+    color: #2b1a1a;
+    margin: 0 0 4px;
+}
+
+.transaksi-item-info small {
+    font-size: 11px;
+    color: #999;
+    display: block;
+    margin-bottom: 4px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.transaksi-item-info p {
+    font-size: 13px;
+    color: #721C24;
+    font-weight: 600;
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+}
+
+.transaksi-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    border-top: 1px solid #f0ebe3;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.transaksi-total {
+    font-size: 14px;
+    font-family: "Segoe UI", sans-serif;
+    color: #2b1a1a;
+}
+
+.transaksi-total span {
+    font-weight: bold;
+    color: #721C24;
+}
+
+.detail-btn {
+    padding: 8px 22px;
+    border: 1.5px solid #721C24;
+    border-radius: 20px;
+    background: transparent;
+    color: #721C24;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-family: "Segoe UI", sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.detail-btn:hover {
+    background: #721C24;
+    color: white;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.empty-icon {
+    font-size: 80px;
+    color: #d6c2a1;
+    margin-bottom: 20px;
+}
+
+.empty-state h4 {
+    font-family: "Georgia", serif;
+    font-weight: normal;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: #2b1a1a;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    font-size: 13px;
+    color: #999;
+    letter-spacing: 1px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.browse-btn {
+    display: inline-block;
+    padding: 12px 32px;
+    border: 1.5px solid #721C24;
+    border-radius: 30px;
+    color: #721C24;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.browse-btn:hover {
+    background: #721C24;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .transaksi-wrapper {
+        padding: 30px 16px 80px;
+    }
+
+    .transaksi-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .detail-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

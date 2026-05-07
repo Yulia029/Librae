@@ -1,0 +1,58 @@
+.kategori-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 60px 100px;
+}
+
+.kategori-title {
+    font-family: "Georgia", serif;
+    font-weight: normal;
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #721C24;
+    margin-bottom: 32px;
+    text-transform: uppercase;
+}
+
+.kategori-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.empty-kategori {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.empty-kategori .empty-icon {
+    font-size: 80px;
+    color: #d6c2a1;
+    margin-bottom: 20px;
+}
+
+.empty-kategori h4 {
+    font-family: "Georgia", serif;
+    font-weight: normal;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: #2b1a1a;
+    margin-bottom: 10px;
+}
+
+.empty-kategori p {
+    font-size: 13px;
+    color: #999;
+    letter-spacing: 1px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+    .kategori-wrapper {
+        padding: 30px 16px 80px;
+    }
+}

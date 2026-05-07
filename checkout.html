@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Librae</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<nav class="navbar bg-white border-bottom px-4 py-3">
+    <div class="d-flex align-items-center gap-3">
+        <button class="btn p-0 border-0" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu">
+            <i class='bx bx-menu fs-3 main-color'></i>
+        </button>
+        <div class="logo-box">
+            <img src="img/logo.png" alt="logo">
+            <span class="logo-text">LIBRAE</span>
+        </div>
+    </div>
+    <div class="d-flex gap-4">
+        <a href="#" id="searchBtn">
+            <i class='bx bx-search fs-4 main-color'></i>
+        </a>
+        <a href="cart.html"><i class='bx bx-cart fs-4 main-color'></i></a>
+        <div class="user-dropdown-wrap">
+    <a href="login.html" id="userBtn">
+        <i class='bx bx-user fs-4 main-color'></i>
+    </a>
+    <div class="user-dropdown" id="userDropdown">
+        <div class="dropdown-name" id="dropdownName">Halo!</div>
+        <div class="dropdown-divider"></div>
+        <a href="profile.html"><i class='bx bx-user'></i> Profile</a>
+        <a href="transaksi.html"><i class='bx bx-receipt'></i> Transaksi</a>
+        <a href="wishlist.html"><i class='bx bx-heart'></i> Wishlist</a>
+        <div class="dropdown-divider"></div>
+        <a href="#" id="logoutBtn" class="logout-link">
+            <i class='bx bx-log-out'></i> Logout
+        </a>
+    </div>
+</div>
+    </div>
+</nav>
+
+<div class="search-box">
+    <i class='bx bx-search'></i>
+    <input type="text" placeholder="Cari buku...">
+</div>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="sidebarMenu">
+    <div class="offcanvas-body p-0">
+        <div class="sidebar-menu">
+            <a href="index.html">Home</a>
+            <a data-bs-toggle="collapse" href="#kategoriMenu">
+                Kategori <span class="float-end">⌄</span>
+            </a>
+            <div class="collapse submenu" id="kategoriMenu">
+                <a href="kategori.html?nama=thriller">Thriller</a>
+                <a href="kategori.html?nama=romance">Romance</a>
+                <a href="kategori.html?nama=horror">Horror</a>
+                <a href="kategori.html?nama=mystery">Mystery</a>
+                <a href="kategori.html?nama=angst">Angst</a>
+            </div>
+            <a href="transaksi.html">Transaksi</a>
+            <a href="#">Wishlist</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</div>
+
+<a class="back-link" onclick="history.back()">
+    <i class='bx bx-arrow-back'></i>
+</a>
+
+<div class="checkout-wrapper">
+    <h2 class="checkout-title">Checkout</h2>
+
+    <div class="checkout-layout">
+
+        <div class="checkout-left">
+
+            <div class="checkout-card">
+                <h5 class="card-section-title">Personal Information</h5>
+                <div class="input-field">
+                    <input type="text" id="fullName" placeholder="Full Name">
+                    <small class="field-error" id="nameError"></small>
+                </div>
+                <div class="input-field">
+                    <input type="email" id="emailCheckout" placeholder="Email">
+                    <small class="field-error" id="emailError"></small>
+                </div>
+                <div class="input-field">
+                    <input type="tel" id="phone" placeholder="Phone Number">
+                    <small class="field-error" id="phoneError"></small>
+                </div>
+            </div>
+
+            <div class="checkout-card">
+                <h5 class="card-section-title">Payment Method</h5>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="bank">
+                    <span class="radio-custom"></span>
+                    Bank Transfer
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="ewallet">
+                    <span class="radio-custom"></span>
+                    E-Wallet
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="cod">
+                    <span class="radio-custom"></span>
+                    Cash On Delivery
+                </label>
+
+                <small class="field-error" id="paymentError"></small>
+            </div>
+
+        </div>
+
+        <div class="checkout-right">
+            <div class="checkout-card order-summary">
+                <h5 class="card-section-title">Order</h5>
+
+                <div id="summaryItemList"></div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="checkoutSubtotal"></span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span id="checkoutShipping">Rp0</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="checkoutTotal"></span>
+                </div>
+
+                <button class="checkout-btn" id="checkoutBtn">CHECKOUT</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-content container">
+        <div class="footer-left">
+            <img src="img/logo2.png" alt="logo">
+            <h3>LIBRAE</h3>
+            <p>Your timeless reading companion</p>
+        </div>
+        <div class="footer-center">
+            <p>CONNECT</p>
+            <div class="icons">
+                <a href="https://instagram.com/philanaravenaa" target="_blank">
+                    <i class='bx bxl-instagram'></i>
+                </a>
+                <a href="mailto:narevayulia91@gmail.com">
+                    <i class='bx bx-envelope'></i>
+                </a>
+                <a href="https://tiktok.com/@alinxz205" target="_blank">
+                    <i class='bx bxl-tiktok'></i>
+                </a>
+            </div>
+            <small>© 2026 librae</small>
+        </div>
+        <div class="footer-right">
+            <a href="index.html">Home</a>
+            <a href="#">Kategori</a>
+            <a href="#">Wishlist</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="books.js"></script>
+<script src="cart.js"></script>
+<script src="checkout.js"></script>
+<script src="wishlist.js"></script>
+<script src="profile.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
